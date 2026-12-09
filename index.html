@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deniz Kaya — Yazılar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ağırbaşlı, güven veren, klasik — Apple sadeliğinde bol boşluk
+   IDEA: köklü bir yayınevinin vitrini; her yazı ciltli bir kitap gibi
+   PICTURE: lacivert ciltli kapak, ince altın çizgili dolma kalem ucu
+   COLOUR and TYPE: beyaz + #f4f5f7, gece laciverti #14213d ana renk, tek vurgu derin mavi; başlıklar Newsreader serif, arayüz SF/Inter
+   LAYOUT: ince cam menü, ortalanmış büyük başlık, öne çıkan kart, yazı ızgarası, lacivert hakkımda bandı, alt bilgi */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1120);--alt:light-dark(#f4f5f7,#121a2c);--card:light-dark(#fff,#16203a);--ink:light-dark(#14213d,#eef1f6);--mute:light-dark(#5a6478,#a3acbd);--line:light-dark(#d9dde4,#26304a);--blue:light-dark(#1f4e8c,#7fa8e0);--navy:#14213d;--gold:#c8b38a;--c-is:light-dark(#1f4e8c,#86b0ea);--t-is:light-dark(#eaf1fb,#14233f);--c-hobiler:light-dark(#1f6f63,#7fcfbf);--t-hobiler:light-dark(#e8f4f1,#10282a);--c-genel:light-dark(#8c2f3c,#e59aa5);--t-genel:light-dark(#f8ecee,#2a1720)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,20px)}
+h1,h2,h3{font-family:Newsreader,Georgia,"Times New Roman",serif;font-weight:500!important;letter-spacing:-.015em;line-height:1.1;text-wrap:balance;margin:0}
+.view{display:none}.view.on{display:block;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:light-dark(rgba(255,255,255,.78),rgba(0,0,0,.72));backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:52px;gap:16px}
+.brand{font-weight:600;font-size:17px;color:var(--ink);white-space:nowrap;flex:none}.brand:hover{text-decoration:none}
+.nav nav{display:flex;overflow-x:auto;scrollbar-width:none;gap:clamp(14px,2.5vw,24px);font-size:14px}.nav nav a{color:var(--ink);opacity:.8;padding:12px 0}.nav nav a:hover{opacity:1;text-decoration:none}
+.note{background:var(--alt);color:var(--mute);font-size:13px;text-align:center;padding:8px 16px}
+</style>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#">Deniz Kaya</a>
+  <nav><a href="#yazilar">Yazılar</a><a href="#is-hayatim">İş Hayatım</a><a href="#hakkimda">Hakkımda</a><a href="#iletisim">İletişim</a></nav>
+</div></header>
+<div class="note">Taslak — isim, yazılar, iş geçmişi ve metinler örnektir; sizin bilgilerinizle değiştirilecek.</div>
+
+<main>
+<section class="view on" id="v-home">
+
+<style>
+.top{background:radial-gradient(70% 60% at 15% 0%,light-dark(#e3ecfa,#16264a) 0%,transparent 70%),radial-gradient(60% 55% at 90% 10%,light-dark(#f6e7e9,#2a1622) 0%,transparent 70%),radial-gradient(60% 60% at 55% 100%,light-dark(#e4f2ee,#0f2a2a) 0%,transparent 70%)}
+.top .wrap{padding-bottom:clamp(40px,6vw,72px)}
+.hero{padding:clamp(56px,9vw,120px) 0 clamp(32px,5vw,56px);text-align:center}
+.hero h1 em{font-style:italic;color:var(--c-genel)}
+.hero h1{font-size:clamp(40px,7vw,72px);font-weight:700}
+.hero p{font-size:clamp(19px,2.2vw,23px);color:var(--mute);max-width:620px;margin:18px auto 0;line-height:1.4}
+.feat{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--card);box-shadow:0 20px 50px -20px rgba(20,33,61,.35);border-radius:28px;overflow:hidden;color:var(--ink);transition:transform .3s ease}
+.feat:hover{text-decoration:none;transform:scale(1.008)}
+.cover{position:relative;min-height:360px;background:radial-gradient(120% 90% at 30% 20%,#24365e 0%,#14213d 55%,#0d1730 100%)}
+.cover svg{position:absolute;inset:0;width:100%;height:100%}
+.feat .txt{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.kick{font-size:14px;font-weight:600;color:var(--blue)}
+.feat h2{font-size:clamp(28px,3.6vw,40px)}
+.feat p{margin:0;color:var(--mute);font-size:18px}
+.more{font-weight:500;color:var(--blue)}
+@media(max-width:760px){.feat{grid-template-columns:1fr}.cover{min-height:240px}}
+</style>
+<div class="top"><div class="wrap">
+  <div class="hero">
+    <h1>Düşünceler, notlar, <em>hikâyeler.</em></h1>
+    <p>Okuduklarım, gezdiğim yerler ve aklımdan geçenler üzerine yazılar.</p>
+  </div>
+  <a class="feat" href="#yazi-1" aria-label="Öne çıkan yazı">
+    <div class="cover" aria-hidden="true">
+      <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
+        <defs><linearGradient id="nib" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6d6b0"/><stop offset=".55" stop-color="#c8b38a"/><stop offset="1" stop-color="#8f7a52"/></linearGradient></defs>
+        <rect x="40" y="36" width="520" height="328" rx="6" fill="none" stroke="#c8b38a" stroke-opacity=".35"/>
+        <rect x="52" y="48" width="496" height="304" rx="3" fill="none" stroke="#c8b38a" stroke-opacity=".18"/>
+        <g transform="translate(300 196) rotate(-35)">
+          <ellipse cx="0" cy="118" rx="40" ry="8" fill="#000" fill-opacity=".25"/>
+          <path d="M0-120 C34-70 44-20 40 40 L0 100 L-40 40 C-44-20 -34-70 0-120Z" fill="url(#nib)"/>
+          <path d="M0-120 C-34-70 -44-20 -40 40 L0 100Z" fill="#fff" fill-opacity=".12"/>
+          <path d="M0-10 V96" stroke="#14213d" stroke-width="3"/>
+          <circle cx="0" cy="-14" r="9" fill="#14213d"/>
+          <path d="M-22 40 H22" stroke="#14213d" stroke-opacity=".35" stroke-width="2"/>
+        </g>
+        <path d="M120 330 C220 300 300 345 400 318 S520 300 540 310" fill="none" stroke="#c8b38a" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="txt">
+      <span class="kick" style="color:var(--c-genel)">Son yazı · Genel · 2 Aralık 2026</span>
+      <h2>Sabahları yazmanın sessiz gücü</h2>
+      <p>Günün ilk saatinde, kimse uyanmadan önce yazılan birkaç satırın gün boyu nasıl bir pusula olduğuna dair.</p>
+      <span class="more">Devamını oku ›</span>
+    </div>
+  </a>
+</div></div>
+
+<style>
+.list{padding:clamp(48px,7vw,96px) 0}
+.list h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;background:var(--alt);border-radius:22px;padding:28px;color:var(--ink);min-height:220px;transition:transform .3s ease}
+.card:hover{text-decoration:none;transform:translateY(-3px);box-shadow:0 14px 30px -16px rgba(20,33,61,.35)}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.card{min-height:0;padding:24px}.seg{display:flex}.seg button{flex:1;padding:0 10px}}
+.card .date{font-size:13px;color:var(--mute)}
+.card h3{font-size:22px;font-weight:600;line-height:1.2}
+.card p{margin:0;color:var(--mute);font-size:16px;flex:1}
+.seg{display:inline-flex;background:var(--alt);border:1px solid var(--line);border-radius:99px;padding:4px;gap:2px;margin-bottom:36px;max-width:100%;overflow-x:auto}
+.seg button{font:500 15px/1 -apple-system,Inter,sans-serif;color:var(--ink);background:none;border:0;border-radius:99px;min-height:40px;padding:0 18px;cursor:pointer;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff;box-shadow:0 2px 8px rgba(20,33,61,.25)}
+.seg button[data-c=is][aria-pressed=true]{background:light-dark(#1f4e8c,#2b5ea3)}.seg button[data-c=hobiler][aria-pressed=true]{background:light-dark(#1f6f63,#22806f)}.seg button[data-c=genel][aria-pressed=true]{background:light-dark(#8c2f3c,#a33a4a)}
+.cat{margin-bottom:56px;scroll-margin-top:72px}.cat:last-child{margin-bottom:0}
+.cat-h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:22px}
+.cat-h h3{font-size:clamp(24px,3vw,30px);display:flex;align-items:center;gap:12px;color:var(--cc)}
+.ico{width:40px;height:40px;border-radius:12px;background:var(--cc);display:grid;place-items:center;flex:none}
+.ico svg{width:22px;height:22px}
+.cat{--cc:var(--c-is);--ct:var(--t-is)}.cat.hobiler{--cc:var(--c-hobiler);--ct:var(--t-hobiler)}.cat.genel{--cc:var(--c-genel);--ct:var(--t-genel)}
+.cat .card{background:var(--ct);border-color:transparent}.cat .tag{color:var(--cc)}.cat .more{color:var(--cc)}.cat-h{border-color:var(--cc)}
+.cat-h span{color:var(--mute);font-size:14px;white-space:nowrap}
+.cat-d{color:var(--mute);margin:-10px 0 22px;font-size:16px}
+.tag{align-self:flex-start;font-size:12px;font-weight:600;color:var(--blue);border:1px solid currentColor;padding:3px 10px;border-radius:99px;opacity:.9}
+.card{border:1px solid var(--line);background:var(--card)}
+</style>
+<section class="list wrap" aria-labelledby="t-all">
+  <h2 id="t-all">Yazılar</h2>
+  <div class="seg" role="group" aria-label="Kategori seç" id="seg">
+    <button data-c="" aria-pressed="true">Tümü</button>
+    <button data-c="is" aria-pressed="false">İş</button>
+    <button data-c="hobiler" aria-pressed="false">Hobiler</button>
+    <button data-c="genel" aria-pressed="false">Genel</button>
+  </div>
+  <div id="grid"></div>
+</section>
+
+<style>
+.career{padding:clamp(56px,8vw,110px) 0;border-top:1px solid var(--line);scroll-margin-top:52px}
+.career .head{max-width:680px;margin-bottom:clamp(32px,5vw,52px)}
+.career .head h2{font-size:clamp(32px,5vw,48px)}
+.career .head p{color:var(--mute);font-size:19px;margin:16px 0 0}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--c-is),var(--gold))}
+.tl li{position:relative;padding:0 0 34px 40px}.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--c-is)}
+.tl li.now::before{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 5px light-dark(#f3ecdc,#2b2618)}
+.yr{font-size:14px;font-weight:600;color:var(--c-is);white-space:nowrap}
+.tl h3{font-size:24px;margin:6px 0 2px}
+.co{color:var(--ink);font-weight:500;font-size:16px}
+.tl p{color:var(--mute);margin:8px 0 0;font-size:16px}
+.side{display:grid;gap:18px}
+.box{background:var(--t-is);border-radius:22px;padding:26px}
+.box h4{margin:0 0 14px;font:600 13px/1.2 -apple-system,Inter,sans-serif;color:var(--c-is)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 12px}
+.edu{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.edu b{display:block;font-weight:600;font-size:16px}.edu span{color:var(--mute);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center}
+.stats b{display:block;font:500 34px/1 Newsreader,Georgia,serif;color:var(--navy)}
+:root[data-theme=dark] .stats b{color:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .stats b{color:var(--gold)}}
+.stats span{font-size:13px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn2{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;font-weight:500;font-size:15px}
+.btn2.p{background:var(--navy);color:#fff}.btn2.o{border:1px solid var(--navy);color:var(--ink)}
+.btn2:hover{text-decoration:none;filter:brightness(1.1)}
+@media(max-width:820px){.cgrid{grid-template-columns:1fr}}
+</style>
+<section class="career" id="is-hayatim-blok" aria-labelledby="t-career">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="t-career">Profesyonel İş Hayatım</h2>
+      <p>Yaklaşık 15 yıldır proje yönetimi ve ekip liderliği alanında çalışıyorum. İnsanları, süreçleri ve hedefleri bir araya getirmeyi seviyorum.</p>
+    </div>
+    <div class="cgrid">
+      <ol class="tl">
+        <li class="now"><span class="yr">2021 – Bugün</span><h3>Proje Direktörü</h3><div class="co">Örnek Teknoloji A.Ş. · İstanbul</div><p>30 kişilik ekibin yönetimi, kurumsal dönüşüm projeleri ve müşteri ilişkilerinden sorumluyum.</p></li>
+        <li><span class="yr">2016 – 2021</span><h3>Kıdemli Proje Yöneticisi</h3><div class="co">Örnek Danışmanlık Ltd. · İstanbul</div><p>Finans ve perakende sektörlerinde 20'den fazla projenin planlanması ve teslimi.</p></li>
+        <li><span class="yr">2012 – 2016</span><h3>İş Analisti</h3><div class="co">Örnek Holding · Ankara</div><p>Süreç analizi, raporlama ve yeni sistemlerin devreye alınması.</p></li>
+        <li><span class="yr">2010 – 2012</span><h3>Uzman Yardımcısı</h3><div class="co">Örnek Bankası · Ankara</div><p>Kariyerime operasyon ve müşteri hizmetleri ekiplerinde başladım.</p></li>
+      </ol>
+      <div class="side">
+        <div class="box"><div class="stats"><div><b>15+</b><span>yıl deneyim</span></div><div><b>40+</b><span>proje</span></div><div><b>4</b><span>şirket</span></div></div></div>
+        <div class="box"><h4>Uzmanlık alanları</h4><div class="chips"><span>Proje yönetimi</span><span>Ekip liderliği</span><span>Strateji</span><span>Süreç iyileştirme</span><span>Müşteri ilişkileri</span><span>Eğitim ve mentorluk</span></div></div>
+        <div class="box"><h4>Eğitim ve sertifikalar</h4><ul class="edu"><li><b>İşletme Yüksek Lisansı (MBA)</b><span>Örnek Üniversitesi · 2015</span></li><li><b>İktisat Lisans</b><span>Örnek Üniversitesi · 2010</span></li><li><b>PMP Sertifikası</b><span>PMI · 2017</span></li></ul></div>
+        <div class="links"><a class="btn2 p" href="#iletisim">LinkedIn profilim</a><a class="btn2 o" href="#iletisim">Özgeçmiş (PDF)</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.about{background:var(--navy);color:#eef1f6;padding:clamp(56px,8vw,110px) 0;text-align:center}
+.avatar{width:112px;height:112px;border-radius:50%;margin:0 auto 24px;background:#1d2d50;border:1px solid var(--gold);display:grid;place-items:center;font:500 40px/1 Newsreader,Georgia,serif;color:var(--gold)}
+.about h2{font-size:clamp(32px,5vw,48px)}
+.about p{max-width:600px;margin:18px auto 0;color:#b9c2d3;font-size:19px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 24px;border-radius:99px;background:#fff;color:var(--navy);font-weight:500;margin-top:28px}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+</style>
+<section class="about" id="hakkimda-blok" aria-labelledby="t-about">
+  <div class="wrap">
+    <div class="avatar" aria-hidden="true">DK</div>
+    <h2 id="t-about">Merhaba, ben Deniz.</h2>
+    <p>İstanbul'da yaşıyorum. Gün içinde iş hayatının koşturmasında, akşamları ise kitapların ve defterlerin arasındayım. Bu site, yıllardır biriktirdiğim notların ve yeni yazılarımın evi.</p>
+    <a class="btn" href="#iletisim">Bana yazın</a>
+  </div>
+</section>
+</section>
+
+<style>
+.post{padding:clamp(40px,7vw,88px) 0 clamp(56px,8vw,110px)}
+.post .wrap{max-width:720px}
+.back{font-size:15px;display:inline-flex;min-height:44px;align-items:center}
+.post .date{color:var(--mute);font-size:15px;margin:22px 0 12px}
+.post h1{font-size:clamp(34px,5.5vw,52px);font-weight:700}
+.post .lead{font-size:clamp(20px,2.4vw,24px);color:var(--mute);line-height:1.4;margin:20px 0 36px}
+.body{font-family:Newsreader,Georgia,serif;font-size:21px;line-height:1.7}
+.body p{margin:0 0 1.2em}
+.body blockquote{margin:1.6em 0;padding-left:22px;border-left:3px solid var(--blue);font-style:italic;color:var(--mute)}
+.nextp{margin-top:48px;padding-top:28px;border-top:1px solid var(--line);font-size:15px;color:var(--mute)}
+.nextp a{display:block;font-size:20px;font-weight:600;margin-top:6px}
+</style>
+<section class="view post" id="v-post" aria-live="polite"><div class="wrap" id="postbox"></div></section>
+</main>
+
+<style>
+footer{background:#0d1730;font-size:14px;color:#a3acbd;padding:32px 0 44px;border-top:1px solid #26304a}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer b{color:var(--gold);font-weight:500}
+</style>
+<footer id="iletisim"><div class="wrap">
+  <span>İletişim: <b>merhaba@alanadiniz.com</b></span>
+  <span>© 2026 Deniz Kaya · alanadiniz.com</span>
+</div></footer>
+
+<script>
+{
+const posts=[
+ {id:1,cat:"genel",tag:"Deneme",date:"2 Aralık 2026",title:"Sabahları yazmanın sessiz gücü",lead:"Günün ilk saatinde, kimse uyanmadan önce yazılan birkaç satırın gün boyu nasıl bir pusula olduğuna dair.",
+  body:["Üç yıl önce bir alışkanlık edindim: Sabah kahvemi koyduktan sonra telefonu elime almadan önce, bir sayfa yazıyorum. Bazen bir anı, bazen bir liste, çoğu zaman da sadece dağınık cümleler.","İlk haftalarda yazdıklarımın hiçbir değeri yok gibiydi. Ama zamanla fark ettim ki asıl değer yazılanda değil, yazma eyleminin kendisindeydi. Zihnimdeki gürültü kâğıda döküldükçe gün daha net bir şekle bürünüyordu.","<blockquote>Yazmak, düşünmenin en yavaş ve en dürüst hâlidir.</blockquote>","Bugün bu siteyi açmamın sebebi de bu: O sayfalardan bazılarını, biraz daha toparlanmış hâlleriyle paylaşmak. Belki birinize de bir sabah eşlik ederler."]},
+ {id:2,cat:"hobiler",tag:"Kitaplar",date:"18 Kasım 2026",title:"Bu sonbahar okuduğum beş kitap",lead:"Yavaş okunan, altı çizilen ve uzun süre akılda kalan kitaplar üzerine kısa notlar.",
+  body:["Sonbahar benim için her zaman okuma mevsimi oldu. Bu yıl da kendime bir söz verdim: Az ama derin okuyacaktım.","Listedeki her kitap farklı bir yerden yakaladı beni. Bazısı bir cümlesiyle, bazısı bitirdikten günler sonra aklıma düşen bir sahnesiyle.","Önümüzdeki haftalarda her biri hakkında ayrı bir yazı yazmayı planlıyorum."]},
+ {id:3,cat:"hobiler",tag:"Gezi",date:"3 Kasım 2026",title:"Ayvalık'ta üç gün, hiç plan yapmadan",lead:"Haritayı kapatıp sokakların sizi götürmesine izin verdiğinizde neler oluyor?",
+  body:["Bu kez hiçbir şey planlamadım. Ne bir rota ne bir liste. Sadece bir otel rezervasyonu ve rahat bir çift ayakkabı.","Taş sokaklar, sabah erkenden açılan fırınlar ve akşamüstü Cunda'ya vuran o turuncu ışık… Plansızlığın en güzel yanı, hiçbir şeyi kaçırma korkusunun olmamasıydı."]},
+ {id:4,cat:"genel",tag:"Notlar",date:"20 Ekim 2026",title:"Daha az ama daha iyi",lead:"Eşyalarla, işlerle ve bildirimlerle kurduğum ilişkiyi sadeleştirme denemem.",
+  body:["Bir pazar günü çekmeceleri boşaltırken fark ettim: Sahip olduğum şeylerin çoğunu en son ne zaman kullandığımı hatırlamıyordum.","O günden beri küçük bir kural uyguluyorum: Bir şey girerse, bir şey çıkar. Eşyalar için başladı, şimdi takvimim ve telefonum için de geçerli."]}
+ ,{id:5,cat:"is",tag:"Çalışma",date:"25 Kasım 2026",title:"Bir hafta toplantısız çalışmak",lead:"Takvimimi bir haftalığına boşalttım. Verimlilik, iletişim ve ekip üzerine öğrendiklerim.",
+  body:["Geçen ay küçük bir deney yaptım: Bir hafta boyunca, zorunlu olanlar dışında hiçbir toplantıya katılmadım.","İlk iki gün tedirgindim; bir şeyleri kaçıracağımı düşündüm. Üçüncü günden itibaren ise uzun zamandır ertelediğim işleri bitirmeye başladım.","Vardığım sonuç basit: Toplantılar kötü değil, ama her konunun bir toplantıya ihtiyacı yok. İyi yazılmış iki paragraf çoğu zaman bir saatlik görüşmenin yerini tutuyor."]},
+ {id:6,cat:"is",tag:"Liderlik",date:"10 Kasım 2026",title:"İyi bir e-posta yazmanın dört kuralı",lead:"Kısa, net ve saygılı yazışmanın iş hayatında ne kadar fark yarattığına dair notlar.",
+  body:["Yıllar içinde binlerce e-posta yazdım ve okudum. En etkili olanların ortak bir yanı vardı: Okuyanın zamanına saygı.","Konuyu ilk cümlede söyleyin, ne beklediğinizi açıkça yazın, gereksiz kişileri eklemeyin ve göndermeden önce bir kez yüksek sesle okuyun."]}
+];
+const grid=document.getElementById('grid'),box=document.getElementById('postbox');
+const icons={is:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>',hobiler:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg>',genel:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>'};
+const cats=[{k:"is",n:"İş",d:"Çalışma hayatı, liderlik ve verimlilik üzerine."},{k:"hobiler",n:"Hobiler",d:"Kitaplar, geziler ve keyifle yapılan her şey."},{k:"genel",n:"Genel",d:"Günlük düşünceler, denemeler ve notlar."}];
+const card=p=>`<a class="card" href="#yazi-${p.id}"><span class="tag">${p.tag}</span><span class="date">${p.date}</span><h3>${p.title}</h3><p>${p.lead}</p><span class="more">Oku ›</span></a>`;
+const seg=document.getElementById('seg');
+function show(c){
+  for(const b of seg.querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.c===c?'true':'false');
+  grid.innerHTML=cats.filter(x=>!c||x.k===c).map(x=>{const ps=posts.filter(p=>p.cat===x.k);return `<section class="cat ${x.k}" id="cat-${x.k}"><div class="cat-h"><h3><span class="ico" aria-hidden="true">${icons[x.k]}</span>${x.n}</h3><span>${ps.length} yazı</span></div><p class="cat-d">${x.d}</p><div class="grid">${ps.map(card).join('')}</div></section>`}).join('');
+}
+seg.addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(b.dataset.c);}});
+show('');
+const home=document.getElementById('v-home'),post=document.getElementById('v-post');
+function route(){
+  const h=location.hash.slice(1),m=h.match(/^yazi-(\d+)$/);
+  if(m){
+    const i=posts.findIndex(p=>p.id==m[1]),p=posts[i];
+    if(p){
+      const n=posts[(i+1)%posts.length];
+      box.innerHTML=`<a class="back" href="#">‹ Tüm yazılar</a><div class="date">${p.date} · ${cats.find(c=>c.k===p.cat).n} · ${p.tag}</div><h1>${p.title}</h1><p class="lead">${p.lead}</p><div class="body">${p.body.map(t=>t.startsWith('<blockquote>')?t:`<p>${t}</p>`).join('')}</div><div class="nextp">Sıradaki yazı<a href="#yazi-${n.id}">${n.title}</a></div>`;
+      home.classList.remove('on');post.classList.add('on');window.scrollTo(0,0);return;
+    }
+  }
+  post.classList.remove('on');home.classList.add('on');
+  const k=h.match(/^kategori-(is|hobiler|genel)$/);
+  if(k){show(k[1]);document.getElementById('t-all').scrollIntoView();return;}
+  if(h==='yazilar'){document.getElementById('t-all').scrollIntoView();return;}
+  if(h==='is-hayatim'){document.getElementById('is-hayatim-blok').scrollIntoView();return;}
+  if(h==='hakkimda'){document.getElementById('hakkimda-blok').scrollIntoView();}
+  else if(h==='iletisim'){document.getElementById('iletisim').scrollIntoView();}
+  else window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
